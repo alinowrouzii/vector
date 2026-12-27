@@ -1,0 +1,77 @@
+{
+  "name": "vector-chat",
+  "displayName": "Vector Chat",
+  "description": "Chat with custom OpenAI-compatible models directly inside Vector.",
+  "version": "0.1.0",
+  "publisher": "vector",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.152.0"
+  },
+  "categories": [
+    "AI",
+    "Chat"
+  ],
+  "main": "./out/extension",
+  "activationEvents": [
+    "onView:vectorChat.chatView",
+    "onCommand:vectorChat.addModel"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "vectorChat.open",
+        "title": "Open Vector Chat",
+        "category": "Vector Chat"
+      },
+      {
+        "command": "vectorChat.addModel",
+        "title": "Add OpenAI-Compatible Model",
+        "category": "Vector Chat"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "vectorChat",
+          "title": "Vector Chat",
+          "icon": "./media/vector-chat.svg"
+        }
+      ]
+    },
+    "views": {
+      "vectorChat": [
+        {
+          "id": "vectorChat.chatView",
+          "name": "Chat",
+          "type": "webview"
+        }
+      ]
+    },
+    "menus": {
+      "view/title": [
+        {
+          "command": "vectorChat.addModel",
+          "when": "view == vectorChat.chatView",
+          "group": "navigation"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Vector Chat",
+      "properties": {
+        "vectorChat.requestTimeout": {
+          "type": "number",
+          "default": 120000,
+          "minimum": 10000,
+          "maximum": 600000,
+          "description": "Request timeout in milliseconds for OpenAI-compatible chat completions."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "pnpm exec gulp compile-extension:vector-chat",
+    "watch": "pnpm exec gulp watch-extension:vector-chat"
+  }
+}
