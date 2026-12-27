@@ -84,3 +84,9 @@ This project has adopted the [Microsoft Open Source Code of Conduct](https://ope
 Copyright (c) Microsoft Corporation. All rights reserved.
 
 Licensed under the [MIT](LICENSE.txt) license.
+
+## Vector Chat
+
+Vector includes a built-in-source chat extension for custom OpenAI-compatible endpoints. Add a provider such as 9Router, enter its API base URL, API key, and exact model ID, then chat from the Vector Chat Activity Bar view. API keys are stored in VS Code SecretStorage.
+
+See [Vector Chat setup and development](extensions/vector-chat/README.md).
