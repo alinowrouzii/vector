@@ -1,3 +1,13 @@
+# Vector
+
+**An open-source Visual Studio Code fork for customizable AI-powered development workflows.**
+
+Vector builds on the VS Code codebase and aims to give developers more control over their AI-assisted coding environment, including the ability to connect custom OpenAI-compatible models and API endpoints without depending on an active Cursor subscription.
+
+> Vector is an independent community fork of Visual Studio Code. It is not affiliated with or endorsed by Microsoft or Cursor.
+
+---
+
 # Visual Studio Code - Open Source ("Code - OSS")
 [![Feature Requests](https://img.shields.io/github/issues/microsoft/vscode/feature-request.svg)](https://github.com/microsoft/vscode/issues?q=is%3Aopen+is%3Aissue+label%3Afeature-request+sort%3Areactions-%2B1-desc)
 [![Bugs](https://img.shields.io/github/issues/microsoft/vscode/bug.svg)](https://github.com/microsoft/vscode/issues?utf8=✓&q=is%3Aissue+is%3Aopen+label%3Abug)
